@@ -1,0 +1,7 @@
+# Dépôt = code + README uniquement
+/*
+!/code/
+!/README.md
+!/.gitignore
+__pycache__/
+*.pyc
